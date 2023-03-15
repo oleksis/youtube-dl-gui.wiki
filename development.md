@@ -44,7 +44,7 @@
 ## Windows Development Environment
 See
 - [Notes](../README.md#Notes)
-- [Python Launcher for Windows)](https://gist.github.com/oleksis/c22ed90daa922c1a072d2593a7f8d5b4)
+- [Python Launcher for Windows](https://gist.github.com/oleksis/c22ed90daa922c1a072d2593a7f8d5b4)
 ```pwsh
 ➜ py -3.11 -m venv venv
 ➜ .\venv\Scripts\Activate.ps1
@@ -64,10 +64,10 @@ Use `pip install tox>=4.1.2` for test diferents Python versions from Microsoft S
 ### Pyenv, Tox and py Launcher
 See [Pyenv and Py Launcher](https://gist.github.com/oleksis/7cab1772862df71f73ce22b7515f6af3#environment-variable)
 ```pwsh
-➜ pyenv install 3.7.9 3.8.10 3.9.13 3.10.10 3.11.1
-➜ pyenv local 3.7.9 3.8.10 3.9.13 3.10.10 3.11.1
+➜ pyenv install 3.7.9 3.8.10 3.9.13 3.10.10 3.11.2
+➜ pyenv local 3.7.9 3.8.10 3.9.13 3.10.10 3.11.2
 ➜ python310 -m venv venv
-➜ $env:VIRTUAL_ENV="${PWD}/venv"
+➜ .\venv\Scripts\Activate.ps1
 ➜ py -m pip install -e .[binaries]
 ➜ py -m pip install -r .\requirements\requirements-dev.in
 ➜ pyenv exec py -m tox
