@@ -150,6 +150,18 @@ Search for 3.10.y in files like:
 ## Install Open Build Service in openSUSE Tumbleweed
 - [Build RPMs in local from PyPI](https://gist.github.com/oleksis/cf45143457cb31f52ebfdcad77a895fe#build-rpms-in-local-from-pypi)
 
+## Install from GitHub
+```bash
+python3 -m pip install -U git+https://github.com/oleksis/youtube-dl-gui#egg=yt-dlg
+```
+
+## Upload and Install from TestPyPI
+```bash
+twine upload --repository testpypi  "youtube-dl-gui/dist/yt_dlg-1.8.6*"
+
+python3 -m pip install -U --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ yt-dlg
+```
+
 ## Distros GNU/Linux with glibc 2.31
 [Manylinux Timeline](https://mayeut.github.io/manylinux-timeline/)
 
